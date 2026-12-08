@@ -268,6 +268,24 @@ textarea {
   margin: 0.75rem 0;
 }
 
+/* Long unbroken words (for example a pasted "AAAA...") wrap inside their card instead of spilling out. */
+.post-card,
+.comment-item,
+.comment-list > *,
+.feed-side > *,
+.feed-main > *,
+.post-list > * {
+  min-width: 0;
+}
+
+.post-body,
+.comment-item p,
+.post-author,
+.feed-side .panel p,
+.feed-side .panel li {
+  overflow-wrap: anywhere;
+}
+
 .post-actions {
   align-items: center;
 }
